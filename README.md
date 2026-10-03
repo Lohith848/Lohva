@@ -1,6 +1,6 @@
 # CYRUS — Personal AI Assistant
 
-> Voice-controlled intelligence for your laptop.
+> An intelligence for your laptop.
 
 🌐 **Website:** [lohva.in](https://lohva.in)&nbsp;&nbsp;
 ---
